@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sevenlabs-japanese-kumiko-textures"
+version = "1.0.0"
+description = "36 seamless 2048x2048 (2K) FDM-tuned Japanese Kumiko, Seigaiha, Sashiko, Kintsugi & Zen heightmap textures for OrcaSlicer 2.5+"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [{name = "SevenLabs 3D (@sevenlabs3d)"}]
+
+[tool.orcaslicer.plugin]
+name = "Japanese & Kumiko Craft Textures Pack"
+author = "sevenlabs3d"
+version = "1.0.0"
+category = "Resource Textures"
